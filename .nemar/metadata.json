@@ -1,0 +1,65 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Caldwell, Matthew": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.16776",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1371/journal.pone.0126695",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001011",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001011",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "BrainSignals Revisited - Models & Data",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "1.24 MB (11 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "A BIDS-formatted functional near-infrared spectroscopy (fNIRS) dataset accompanying the BrainSignals computational model of cerebral physiology. It provides the models and recorded data used to simplify and revisit the BrainSignals model, which relates cerebral hemodynamics and metabolism to measured signals. The data are redistributed from a Zenodo deposit for open release on NEMAR.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "computational model"
+    },
+    {
+      "term": "cerebral physiology"
+    },
+    {
+      "term": "hemodynamics"
+    },
+    {
+      "term": "BrainSignals"
+    }
+  ],
+  "source_hash": "1f3e52cf3001ec44bb632b889efb6d383f10b75aae14f65d548821ea4a4eb20f"
+}
