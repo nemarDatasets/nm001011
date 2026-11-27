@@ -1,0 +1,12 @@
+{
+  "TaskName": "hypercapnia",
+  "SamplingFrequency": 0.3125,
+  "NIRSChannelCount": 8,
+  "NIRSSourceOptodeCount": 1,
+  "NIRSDetectorOptodeCount": 4,
+  "RecordingDuration": 1097.6,
+  "RecordingType": "continuous",
+  "MiscChannelCount": 4,
+  "Manufacturer": "UCL",
+  "ManufacturersModelName": "Broadband NIRS"
+}

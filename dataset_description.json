@@ -1,0 +1,24 @@
+{
+  "Name": "BrainSignals Revisited - Models & Data",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Version": "1.0.0",
+  "Authors": [
+    "Caldwell, Matthew"
+  ],
+  "EthicsApprovals": [
+    "Methods Ethics statement The study was approved by the National Hospital for Neurology and Neurosurgery and Institute of Neurology Research Ethics Committee, study number 04/Q0512/67. (europepmc:PMC4427507 (doi:10.1371/journal.pone.0126695))"
+  ],
+  "ReferencesAndLinks": [
+    "https://zenodo.org/records/16776",
+    "https://doi.org/10.1371/journal.pone.0126695"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://zenodo.org/records/16776",
+      "DOI": "doi:10.5281/zenodo.16776"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}
