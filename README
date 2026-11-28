@@ -22,7 +22,7 @@ NEMAR BIDS-NIRS copy of a public data release (Zenodo 16776), converted to SNIRF
 
 - Four detectors (det1 to det4) are named in the release's column headers. They are written as S1_D1 ... S1_D4; S1 is a placeholder for the single light source implied by the column naming, and positions and source-detector distances are not in the release.
 - optodes.tsv coordinates are n/a.
-- Units: not stated by the release; channels.tsv units are n/a. The dataUnit inside the SNIRF files reads "umol/l"; it was written by the converter and is not a statement of the source.
+- Units: not stated by the release; channels.tsv units are n/a.
 
 ## Source and licence
 
@@ -37,5 +37,9 @@ NEMAR BIDS-NIRS copy of a public data release (Zenodo 16776), converted to SNIRF
 ## Conversion notes
 
 - CSV columns were written to SNIRF as processed HbO/HbR/HbT (dataType 99999); values are unchanged.
-- No wavelengths are stored in the SNIRF files because the release holds concentrations, not intensities; readers that require wavelengths (for example mne.io.read_raw_snirf) will not open them, h5py or a SNIRF library will.
 - Acquisition dates are not kept (SNIRF MeasurementDate is the placeholder 1900-01-01).
+## SNIRF container notes
+- `/nirs/probe/wavelengths` holds `[0, 0]`. The source does not state the wavelengths. The two zeros are a placeholder, not acquisition values; they are present only because some readers (for example `mne.io.read_raw_snirf`) require the field before they open a file of concentrations.
+- Optode positions are not given by the source and are stored as NaN in the SNIRF probe.
+- No `dataUnit` is stored: the source does not state the unit of the concentration values. A reader that assumes a default unit (MNE-Python assumes mol/l) applies its own assumption.
+- All 10 files open with `mne.io.read_raw_snirf` (MNE-Python 1.13.2) and pass the pysnirf2 validator; the data arrays are identical to the previous version.

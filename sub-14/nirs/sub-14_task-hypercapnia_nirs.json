@@ -8,5 +8,6 @@
   "RecordingType": "continuous",
   "MiscChannelCount": 4,
   "Manufacturer": "UCL",
-  "ManufacturersModelName": "Broadband NIRS"
+  "ManufacturersModelName": "Broadband NIRS",
+  "SNIRFContainerNotes": "/nirs/probe/wavelengths holds [0, 0]. The source does not state the wavelengths. The two zeros are a placeholder, not acquisition values; they are present only because some readers (for example mne.io.read_raw_snirf) require the field before they open a file of concentrations. Optode positions are not given by the source and are stored as NaN in the SNIRF probe. No dataUnit is stored: the source does not state the unit of the concentration values. A reader that assumes a default unit (MNE-Python assumes mol/l) applies its own assumption."
 }
