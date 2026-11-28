@@ -1,13 +1,41 @@
 # BrainSignals Revisited - Models & Data
 
-BIDS-formatted FNIRS dataset prepared for open release on NEMAR under **CC-BY-4.0**.
+NEMAR BIDS-NIRS copy of a public data release (Zenodo 16776), converted to SNIRF. Please cite the original release and paper.
 
-## Source & Attribution
+## Dataset type: derivative
 
-- **Source URL:** https://zenodo.org/records/16776
-- **Source DOI:** 10.5281/zenodo.16776
-- **License:** CC-BY-4.0
+- The release holds haemoglobin concentration changes from a broadband NIRS system, one value every 3.2 s, not spectra or intensities.
+- dataset_description.json therefore says DatasetType "derivative".
 
-## Ethics Approval
+## Processing applied before release (as described by the source)
 
-> Methods Ethics statement The study was approved by the National Hospital for Neurology and Neurosurgery and Institute of Neurology Research Ethics Committee, study number 04/Q0512/67. (europepmc:PMC4427507 (doi:10.1371/journal.pone.0126695))
+- The release does not describe how the concentration changes were computed from the spectra.
+- From the paper (Methods): "Monitoring included broadband NIRS, transcranial Doppler ultrasound-derived flow velocity in the middle cerebral artery, continuous arterial blood pressure, pulse oximetry and end tidal CO2, captured at 125 Hz. Data were low-pass filtered at 0.1 Hz with a 5th-order Butterworth filter and resampled to a uniform 3.2 s sampling interval to match the integration time of the NIRS." Whether the NIRS columns of the `original` files were filtered is not stated.
+
+## Contents of this copy
+
+- 10 recordings from 10 adult volunteers (release files hx01 ... hx14 in data/hypercapnia/original), one hypercapnia challenge each, about 12 to 19 minutes at one sample per 3.2 s (0.3125 Hz).
+- Converted columns: delc_INvar_det<1-4>_HbO2, _HHb and _HbT. The release's other columns (delc_var_*, ox-redCCO, systemic signals) are not included. events.tsv holds the release's `marker` column.
+- The Zenodo record is mainly a model repository (BrainSignals model definitions and inputs); only the experimental hypercapnia NIRS tables are converted.
+
+## Channels, optodes and units
+
+- Four detectors (det1 to det4) are named in the release's column headers. They are written as S1_D1 ... S1_D4; S1 is a placeholder for the single light source implied by the column naming, and positions and source-detector distances are not in the release.
+- optodes.tsv coordinates are n/a.
+- Units: not stated by the release; channels.tsv units are n/a. The dataUnit inside the SNIRF files reads "umol/l"; it was written by the converter and is not a statement of the source.
+
+## Source and licence
+
+- Repository: Zenodo, https://doi.org/10.5281/zenodo.16776 ("BrainSignals Revisited - Models & Data"), creator Matthew Caldwell; snapshot of https://github.com/bcmd/bsrv v1.0
+- Licence stated by Zenodo: CC-BY-4.0
+- Associated paper: Caldwell M, et al. (2015) BrainSignals Revisited: Simplifying a Computational Model of Cerebral Physiology. PLOS ONE 10(5):e0126695. doi:10.1371/journal.pone.0126695
+
+## Ethics
+
+- "The study was approved by the National Hospital for Neurology and Neurosurgery and Institute of Neurology Research Ethics Committee, study number 04/Q0512/67. All subjects provided written informed consent." (paper, Ethics statement)
+
+## Conversion notes
+
+- CSV columns were written to SNIRF as processed HbO/HbR/HbT (dataType 99999); values are unchanged.
+- No wavelengths are stored in the SNIRF files because the release holds concentrations, not intensities; readers that require wavelengths (for example mne.io.read_raw_snirf) will not open them, h5py or a SNIRF library will.
+- Acquisition dates are not kept (SNIRF MeasurementDate is the placeholder 1900-01-01).

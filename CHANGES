@@ -1,2 +1,6 @@
+1.0.1 2026-11-28
+  - DatasetType set to derivative: the release holds concentration changes, not spectra; what the source and paper say about processing is quoted in GeneratedBy and README.
+  - EthicsApprovals replaced by the verbatim sentences (a section heading had been merged into the quote).
+  - channels.tsv units changed from umol/L to n/a (the release states no unit); README rewritten from the source.
 1.0.0 2026-11-27
   - Prepared clean BIDS release via nemar-digestion-framework (CC-BY-4.0, verified ethics, privacy-sanitized).

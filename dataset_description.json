@@ -1,14 +1,14 @@
 {
   "Name": "BrainSignals Revisited - Models & Data",
   "BIDSVersion": "1.10.0",
-  "DatasetType": "raw",
+  "DatasetType": "derivative",
   "License": "CC-BY-4.0",
   "Version": "1.0.0",
   "Authors": [
     "Caldwell, Matthew"
   ],
   "EthicsApprovals": [
-    "Methods Ethics statement The study was approved by the National Hospital for Neurology and Neurosurgery and Institute of Neurology Research Ethics Committee, study number 04/Q0512/67. (europepmc:PMC4427507 (doi:10.1371/journal.pone.0126695))"
+    "The study was approved by the National Hospital for Neurology and Neurosurgery and Institute of Neurology Research Ethics Committee, study number 04/Q0512/67. All subjects provided written informed consent. (Caldwell et al. 2015, PLOS ONE, doi:10.1371/journal.pone.0126695, Ethics statement; Europe PMC PMC4427507)"
   ],
   "ReferencesAndLinks": [
     "https://zenodo.org/records/16776",
@@ -20,5 +20,15 @@
       "DOI": "doi:10.5281/zenodo.16776"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "HowToAcknowledge": "Please cite the Zenodo release (doi:10.5281/zenodo.16776) and the associated paper (doi:10.1371/journal.pone.0126695).",
+  "GeneratedBy": [
+    {
+      "Name": "Depositor processing (as released)",
+      "Description": "Broadband NIRS concentration changes as released in data/hypercapnia/original/hx*.csv of the bsrv repository (columns delc_INvar_det<1-4>_HbO2 / _HHb / _HbT); this copy converts the released tables, not spectra or intensities. The release does not describe how the concentration changes were computed. The paper (doi:10.1371/journal.pone.0126695) says of the experimental data set: 'Monitoring included broadband NIRS, transcranial Doppler ultrasound-derived flow velocity in the middle cerebral artery, continuous arterial blood pressure, pulse oximetry and end tidal CO2, captured at 125 Hz. Data were low-pass filtered at 0.1 Hz with a 5th-order Butterworth filter and resampled to a uniform 3.2 s sampling interval to match the integration time of the NIRS.'"
+    },
+    {
+      "Name": "nemar-digestion-framework fNIRS converter",
+      "Description": "Conversion of the public release to BIDS-NIRS (SNIRF) for a NEMAR BIDS release; no signal processing added."
+    }
+  ]
 }
