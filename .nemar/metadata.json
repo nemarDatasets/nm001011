@@ -1,9 +1,35 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "BrainSignals Revisited - Models & Data",
+  "description": "This dataset is a BIDS-NIRS (SNIRF) conversion of haemoglobin concentration changes (HbO2, HHb, HbT) recorded with broadband near-infrared spectroscopy during hypercapnia challenges in 10 healthy adult volunteers. Values are sampled every 3.2 s across four detectors, about 12 to 19 minutes per recording. It derives from the experimental data of the BrainSignals Revisited release, which supports a computational model of cerebral physiology.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
   "authors": {
     "Caldwell, Matthew": {}
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "near-infrared spectroscopy"
+    },
+    {
+      "term": "Hypercapnia",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D006935"
+    },
+    {
+      "term": "cerebral haemodynamics"
+    },
+    {
+      "term": "computational model"
+    },
+    {
+      "term": "hemoglobin concentration"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.16776",
@@ -26,14 +52,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "BrainSignals Revisited - Models & Data",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
     "1.24 MB (11 files)"
   ],
@@ -43,23 +66,6 @@
     ".tsv",
     ".yml"
   ],
-  "description": "A BIDS-formatted functional near-infrared spectroscopy (fNIRS) dataset accompanying the BrainSignals computational model of cerebral physiology. It provides the models and recorded data used to simplify and revisit the BrainSignals model, which relates cerebral hemodynamics and metabolism to measured signals. The data are redistributed from a Zenodo deposit for open release on NEMAR.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "computational model"
-    },
-    {
-      "term": "cerebral physiology"
-    },
-    {
-      "term": "hemodynamics"
-    },
-    {
-      "term": "BrainSignals"
-    }
-  ],
-  "source_hash": "1f3e52cf3001ec44bb632b889efb6d383f10b75aae14f65d548821ea4a4eb20f"
+  "methods_description": "Broadband NIRS was recorded together with transcranial Doppler flow velocity, arterial blood pressure, pulse oximetry and end-tidal CO2 during a hypercapnia challenge. According to the source paper, data were low-pass filtered at 0.1 Hz and resampled to a 3.2 s interval. The released concentration-change tables were converted to SNIRF without additional signal processing.",
+  "source_hash": "73a32b5a515f49b3f9b1bdc957483c557ba7191d8620cc27b6f82b73337a89e9"
 }
