@@ -2,7 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "BrainSignals Revisited - Models & Data",
-  "description": "This dataset is a BIDS-NIRS (SNIRF) conversion of haemoglobin concentration changes (HbO2, HHb, HbT) recorded with broadband near-infrared spectroscopy during hypercapnia challenges in 10 healthy adult volunteers. Values are sampled every 3.2 s across four detectors, about 12 to 19 minutes per recording. It derives from the experimental data of the BrainSignals Revisited release, which supports a computational model of cerebral physiology.",
+  "description": "A BIDS-NIRS (SNIRF) conversion of the experimental hypercapnia data from the BrainSignals Revisited release. It contains broadband NIRS haemoglobin concentration changes (HbO2, HHb, HbT) from four detectors, sampled every 3.2 s in 10 adult volunteers during a hypercapnia challenge. The source Zenodo record mainly holds computational models of cerebral physiology, and only the experimental NIRS tables are converted here.",
+  "methods_description": "Healthy adult volunteers underwent a hypercapnia challenge lasting about 12 to 19 minutes. Monitoring included broadband NIRS, transcranial Doppler flow velocity, arterial blood pressure, pulse oximetry and end-tidal CO2, captured at 125 Hz. Data were low-pass filtered at 0.1 Hz and resampled to a 3.2 s interval to match the NIRS integration time. The released concentration-change tables were converted to SNIRF without further processing.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -21,13 +22,13 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D006935"
     },
     {
-      "term": "cerebral haemodynamics"
+      "term": "cerebral physiology"
+    },
+    {
+      "term": "haemoglobin concentration"
     },
     {
       "term": "computational model"
-    },
-    {
-      "term": "hemoglobin concentration"
     }
   ],
   "related_identifiers": [
@@ -66,6 +67,5 @@
     ".tsv",
     ".yml"
   ],
-  "methods_description": "Broadband NIRS was recorded together with transcranial Doppler flow velocity, arterial blood pressure, pulse oximetry and end-tidal CO2 during a hypercapnia challenge. According to the source paper, data were low-pass filtered at 0.1 Hz and resampled to a 3.2 s interval. The released concentration-change tables were converted to SNIRF without additional signal processing.",
-  "source_hash": "73a32b5a515f49b3f9b1bdc957483c557ba7191d8620cc27b6f82b73337a89e9"
+  "source_hash": "81427789582407e546c8de0e40c42ec620df68eaeb2c6681d3eb1bf05a196e26"
 }
