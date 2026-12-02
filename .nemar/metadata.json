@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "BrainSignals Revisited - Models & Data",
-  "description": "A BIDS-NIRS (SNIRF) conversion of the experimental hypercapnia data from the BrainSignals Revisited release. It contains broadband NIRS haemoglobin concentration changes (HbO2, HHb, HbT) from four detectors, sampled every 3.2 s in 10 adult volunteers during a hypercapnia challenge. The source Zenodo record mainly holds computational models of cerebral physiology, and only the experimental NIRS tables are converted here.",
-  "methods_description": "Healthy adult volunteers underwent a hypercapnia challenge lasting about 12 to 19 minutes. Monitoring included broadband NIRS, transcranial Doppler flow velocity, arterial blood pressure, pulse oximetry and end-tidal CO2, captured at 125 Hz. Data were low-pass filtered at 0.1 Hz and resampled to a 3.2 s interval to match the NIRS integration time. The released concentration-change tables were converted to SNIRF without further processing.",
+  "description": "This dataset is a BIDS-NIRS (SNIRF) conversion of the experimental hypercapnia data released with the BrainSignals Revisited computational model of cerebral physiology. It contains haemoglobin concentration changes (HbO2, HHb, HbT) from a broadband NIRS system, sampled every 3.2 s, recorded in 10 adult volunteers during a hypercapnia challenge. The data were originally released to support model simulation and comparison with measured cerebral physiology.",
+  "methods_description": "Broadband NIRS was recorded with four detector channels during a hypercapnia challenge of roughly 12 to 19 minutes per participant. The source paper reports that monitoring was captured at 125 Hz, low-pass filtered at 0.1 Hz with a 5th-order Butterworth filter, and resampled to a uniform 3.2 s interval. Concentration-change tables from the original release were converted to SNIRF without added signal processing.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -14,7 +14,7 @@
       "term": "fNIRS"
     },
     {
-      "term": "near-infrared spectroscopy"
+      "term": "broadband near-infrared spectroscopy"
     },
     {
       "term": "Hypercapnia",
@@ -22,13 +22,13 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D006935"
     },
     {
-      "term": "cerebral physiology"
-    },
-    {
-      "term": "haemoglobin concentration"
+      "term": "cerebral hemodynamics"
     },
     {
       "term": "computational model"
+    },
+    {
+      "term": "hemoglobin concentration"
     }
   ],
   "related_identifiers": [
@@ -59,7 +59,7 @@
     "nirs"
   ],
   "sizes": [
-    "1.24 MB (11 files)"
+    "2.50 MB (21 files)"
   ],
   "formats": [
     ".json",
@@ -67,5 +67,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "81427789582407e546c8de0e40c42ec620df68eaeb2c6681d3eb1bf05a196e26"
+  "source_hash": "889557904650f6066bf247657539d31c20ede8511050caf77f318e042ae0f39b"
 }
