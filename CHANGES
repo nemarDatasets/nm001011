@@ -1,3 +1,7 @@
+1.0.5 2026-12-02
+  - Clarify in dataset_description.json Name/GeneratedBy/HowToAcknowledge and README that this deposit is the experimental hypercapnia fNIRS subset of Zenodo DOI 10.5281/zenodo.16776 (computational model definitions and systemic signals excluded), matching README H1.
+  - Version in dataset_description.json set to 1.0.5 (was 1.0.4).
+
 1.0.4 2026-12-02
   - Remove false no-licence boilerplate from README (upstream Zenodo record 10.5281/zenodo.16776 is CC-BY-4.0) and align Conversion section heading.
   - Version in dataset_description.json set to 1.0.4 (was 1.0.3).

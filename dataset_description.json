@@ -1,9 +1,9 @@
 {
-  "Name": "BrainSignals Revisited - Models & Data",
+  "Name": "BrainSignals Revisited - Models & Data (hypercapnia fNIRS subset)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
-  "Version": "1.0.4",
+  "Version": "1.0.5",
   "Authors": [
     "Caldwell, Matthew"
   ],
@@ -20,7 +20,7 @@
       "DOI": "10.5281/zenodo.16776"
     }
   ],
-  "HowToAcknowledge": "Please cite the Zenodo release (doi:10.5281/zenodo.16776) and the associated paper (doi:10.1371/journal.pone.0126695).",
+  "HowToAcknowledge": "Please cite the Zenodo release (Caldwell, Matthew, \"BrainSignals Revisited - Models & Data\", doi:10.5281/zenodo.16776) and the associated paper (Caldwell et al. 2015, PLOS ONE, doi:10.1371/journal.pone.0126695), as well as this NEMAR hypercapnia fNIRS BIDS deposit.",
   "GeneratedBy": [
     {
       "Name": "Depositor processing (as released)",
@@ -28,7 +28,7 @@
     },
     {
       "Name": "nemar-digestion-framework fNIRS converter",
-      "Description": "Conversion of the public release to BIDS-NIRS (SNIRF) for a NEMAR BIDS release; no signal processing added."
+      "Description": "Conversion of the experimental hypercapnia broadband NIRS subset from Zenodo DOI 10.5281/zenodo.16776 to BIDS-NIRS (SNIRF) for a NEMAR BIDS release (computational model definitions and systemic signals excluded); no signal processing added."
     }
   ]
 }
