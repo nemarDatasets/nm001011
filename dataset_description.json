@@ -3,7 +3,7 @@
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
-  "Version": "1.0.2",
+  "Version": "1.0.3",
   "Authors": [
     "Caldwell, Matthew"
   ],
@@ -17,7 +17,7 @@
   "SourceDatasets": [
     {
       "URL": "https://zenodo.org/records/16776",
-      "DOI": "doi:10.5281/zenodo.16776"
+      "DOI": "10.5281/zenodo.16776"
     }
   ],
   "HowToAcknowledge": "Please cite the Zenodo release (doi:10.5281/zenodo.16776) and the associated paper (doi:10.1371/journal.pone.0126695).",
