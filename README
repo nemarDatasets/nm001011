@@ -13,9 +13,9 @@ NEMAR BIDS-NIRS copy of a public data release (Zenodo 16776), converted to SNIRF
 - From the paper (Methods): "Monitoring included broadband NIRS, transcranial Doppler ultrasound-derived flow velocity in the middle cerebral artery, continuous arterial blood pressure, pulse oximetry and end tidal CO2, captured at 125 Hz. Data were low-pass filtered at 0.1 Hz with a 5th-order Butterworth filter and resampled to a uniform 3.2 s sampling interval to match the integration time of the NIRS." Whether the NIRS columns of the `original` files were filtered is not stated.
 
 
-## Licence and ethics status (2026-12-01)
+## Licence and ethics status (2026-12-02)
 
-- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Licence recorded for this deposit: CC-BY-4.0 (matching the upstream Zenodo record doi:10.5281/zenodo.16776, Creative Commons Attribution 4.0 International).
 - Ethics approvals recorded in dataset_description.json: The study was approved by the National Hospital for Neurology and Neurosurgery and Institute of Neurology Research Ethics Committee, study number 04/Q0512/67. All subjects provided written informed consent. (Caldwell et al. 2015, PLOS ONE, doi:10.1371/journal.pone.0126695, Ethics statement; Europe PMC PMC4427507).
 
 
@@ -50,7 +50,7 @@ Caldwell, Matthew. "BrainSignals Revisited - Models & Data". https://zenodo.org/
 
 - "The study was approved by the National Hospital for Neurology and Neurosurgery and Institute of Neurology Research Ethics Committee, study number 04/Q0512/67. All subjects provided written informed consent." (paper, Ethics statement)
 
-## Conversion notes
+## Conversion
 
 - CSV columns were written to SNIRF as processed HbO/HbR/HbT (dataType 99999); values are unchanged.
 - Acquisition dates are not kept (SNIRF MeasurementDate is the placeholder 1900-01-01).
