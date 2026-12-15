@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "BrainSignals Revisited - Models & Data (hypercapnia fNIRS subset)",
-  "description": "A BIDS-NIRS conversion of the experimental hypercapnia broadband near-infrared spectroscopy subset from the BrainSignals Revisited release. It contains haemoglobin concentration changes (HbO2, HHb, HbT) from four detectors in 10 adult volunteers, sampled every 3.2 s during a hypercapnia challenge. Computational model files and systemic signals from the original Zenodo record are excluded, and the values are unchanged from the source tables.",
-  "methods_description": "Broadband NIRS concentration changes were recorded in adult volunteers during a hypercapnia challenge, with one value every 3.2 s (0.3125 Hz) and recordings of about 12 to 19 minutes. The source tables were converted to SNIRF as processed HbO/HbR/HbT data without additional signal processing. Optode positions, wavelengths and units are not given by the source.",
+  "description": "A BIDS-NIRS derivative conversion of the experimental hypercapnia broadband near-infrared spectroscopy subset from the BrainSignals Revisited Zenodo release. It contains haemoglobin concentration changes (HbO2, HHb, HbT) from four detectors in 10 adult volunteers, each undergoing one hypercapnia challenge and sampled every 3.2 s. Computational model files and systemic signals from the original release are excluded.",
+  "methods_description": "Broadband NIRS concentration changes were recorded during hypercapnia challenges in adult volunteers at a 3.2 s sampling interval (0.3125 Hz). The source paper states that monitored signals were low-pass filtered at 0.1 Hz (5th-order Butterworth) and resampled to a uniform 3.2 s interval to match the NIRS integration time, but it is not stated whether the NIRS columns in the released files were filtered. The released CSV tables were converted to SNIRF without additional signal processing.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -18,17 +18,13 @@
     },
     {
       "term": "Hypercapnia",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D006935"
+      "subject_scheme": "MeSH"
     },
     {
-      "term": "cerebral haemodynamics"
+      "term": "cerebral physiology"
     },
     {
-      "term": "hemoglobin concentration"
-    },
-    {
-      "term": "computational model"
+      "term": "haemoglobin concentration"
     }
   ],
   "related_identifiers": [
@@ -40,7 +36,7 @@
     {
       "identifier": "10.1371/journal.pone.0126695",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm001011",
@@ -67,5 +63,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "581235cbe234f7deb199bd5b1ab9bf25ea88c2557d5922cdad5b4701795cc688"
+  "source_hash": "2c2dfe912c0fae293c32a34bdbbe46f442e4b4abbe1a8cce8c1831eef927597d"
 }
