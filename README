@@ -21,7 +21,7 @@ NEMAR BIDS-NIRS conversion of the **experimental hypercapnia broadband NIRS subs
 
 ## At a glance
 
-- 10 participant(s); 10 SNIRF recording(s) (experimental hypercapnia fNIRS subset of doi:10.5281/zenodo.16776; computational models and systemic signals excluded); task(s): hypercapnia; device (sidecar): UCL Broadband NIRS; sampling 0.3125 Hz (conversion is signal-identical; details in Conversion below).
+- 10 participant(s); 10 SNIRF recording(s) (experimental hypercapnia fNIRS subset of doi:10.5281/zenodo.16776; computational models and systemic signals excluded); task(s): hypercapnia; device (sidecar): UCL Broadband NIRS; sampling 0.3125 Hz (conversion is converted from upstream recordings; details in Conversion below).
 
 ## Contents of this copy
 
@@ -38,7 +38,7 @@ NEMAR BIDS-NIRS conversion of the **experimental hypercapnia broadband NIRS subs
 
 ## Citation and contact
 
-Caldwell, Matthew. "BrainSignals Revisited - Models & Data". https://doi.org/10.5281/zenodo.16776 (https://zenodo.org/records/16776). This deposit is a signal-identical BIDS-NIRS conversion of the experimental hypercapnia broadband NIRS subset of that release (computational models and systemic signals excluded).
+Caldwell, Matthew. "BrainSignals Revisited - Models & Data". https://doi.org/10.5281/zenodo.16776 (https://zenodo.org/records/16776). This deposit is a converted from upstream recordings BIDS-NIRS conversion of the experimental hypercapnia broadband NIRS subset of that release (computational models and systemic signals excluded).
 
 ## Source and licence
 

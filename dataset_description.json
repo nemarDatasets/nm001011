@@ -17,7 +17,8 @@
   "SourceDatasets": [
     {
       "URL": "https://zenodo.org/records/16776",
-      "DOI": "10.5281/zenodo.16776"
+      "DOI": "10.5281/zenodo.16776",
+      "Version": "1"
     }
   ],
   "HowToAcknowledge": "Please cite the Zenodo release (Caldwell, Matthew, \"BrainSignals Revisited - Models & Data\", doi:10.5281/zenodo.16776) and the associated paper (Caldwell et al. 2015, PLOS ONE, doi:10.1371/journal.pone.0126695), as well as this NEMAR hypercapnia fNIRS BIDS deposit.",
