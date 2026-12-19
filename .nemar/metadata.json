@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "BrainSignals Revisited - Models & Data (hypercapnia fNIRS subset)",
-  "description": "A BIDS-NIRS conversion of the experimental hypercapnia broadband NIRS subset from the BrainSignals Revisited Zenodo release. It contains haemoglobin concentration changes (HbO2, HHb, HbT) from four detectors in 10 adult volunteers, sampled every 3.2 s during a hypercapnia challenge. The computational model files and systemic signals of the original release are excluded.",
-  "methods_description": "Broadband NIRS concentration changes were recorded during a hypercapnia challenge lasting about 12 to 19 minutes, with one value every 3.2 s (0.3125 Hz). The source paper reports monitoring with broadband NIRS, transcranial Doppler, arterial blood pressure, pulse oximetry and end tidal CO2. The released CSV tables were converted to SNIRF as processed HbO/HbR/HbT with values unchanged.",
+  "description": "A BIDS-NIRS conversion of the experimental hypercapnia broadband near-infrared spectroscopy subset from the BrainSignals Revisited release. It contains haemoglobin concentration changes (HbO2, HHb, HbT) from four detectors in 10 adult volunteers, sampled every 3.2 s during a hypercapnia challenge. Computational model files and non-NIRS systemic signals from the source Zenodo record are excluded.",
+  "methods_description": "Broadband NIRS was recorded during a hypercapnia challenge of about 12 to 19 minutes per participant. The source paper reports that monitoring data were low-pass filtered at 0.1 Hz and resampled to a 3.2 s interval to match the NIRS integration time. The released concentration-change tables were converted to SNIRF without additional signal processing.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -40,7 +40,7 @@
     {
       "identifier": "10.1371/journal.pone.0126695",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm001011",
@@ -69,5 +69,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "abfb7bd99f233eec48e68f1ec31067f7d10e27063ac1d6fbc40c823adf8abd68"
+  "source_hash": "53923facef77116a22688f3e63d0d8a7b7048c46f3d51b7eea9942026d2fac39"
 }
