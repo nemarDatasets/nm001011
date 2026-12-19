@@ -31,5 +31,6 @@
       "Name": "nemar-digestion-framework fNIRS converter",
       "Description": "Conversion of the experimental hypercapnia broadband NIRS subset from Zenodo DOI 10.5281/zenodo.16776 to BIDS-NIRS (SNIRF) for a NEMAR BIDS release (computational model definitions and systemic signals excluded); no signal processing added."
     }
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001011"
 }
